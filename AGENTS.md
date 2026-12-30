@@ -25,7 +25,7 @@ Stop at the first of these that works. Config files and dependencies count as co
 
 Max reads the `.html` files themselves. Each one should make sense from top to bottom in a plain text editor.
 
-- **Put the words in the HTML.** Don't insert them with a script. Two pages predate this rule, so don't copy them: `src/index.js` fills the home page from `src/data.json`, and `article.html` loads its text from `html/`.
+- **Put the words in the HTML.** Don't insert them with a script. The home page predates this rule, so don't copy it: `src/index.js` fills it from `src/data.json`.
 - **Style the tags.** A classless stylesheet fits this site. A framework that needs `class="mt-4 flex text-lg"` on each element doesn't, even from a CDN.
 - **Keep the markup plain.** Leave out minified code, generated markup, and wrapper elements that exist only for styling.
 
@@ -33,7 +33,7 @@ Max reads the `.html` files themselves. Each one should make sense from top to b
 
 - `npm i`, then `npm test`, starts a web server at `http://localhost:3000`. It doesn't run the tests, and it keeps running until you stop it.
 - The tests run in a browser at `http://localhost:3000/test`, which loads Mocha and Chai from unpkg.com. Every test must pass.
-- Preview an article at `/article?key=theBatchFramework`. The local server drops the key if you use `/article.html`.
+- Preview an article at `/article/theBatchFramework.html`.
 - Look at your change at phone and desktop widths before you call it done.
 
 ## Publish with care
