@@ -3,7 +3,7 @@
     "meta": {
       "author": "Max Tremaine",
       "contact": "me@maxtremaine.com",
-      "lastUpdated": "April 1, 2026",
+      "lastUpdated": "December 30, 2026",
       "welcomeMessage": "\nHi Stranger!\n\nWelcome to the console of my website. Pretty sweet right? You can find all of the code that I used to put this together in the source, vanilla HTML and JS, and find all of the data at http://www.maxtremaine.com/max_tremaine_dot_com.json.\n\n-Max",
       "types": {
         "contact": {
@@ -48,7 +48,7 @@
     "data": {
       "contact": {
         "twitter": {
-          "title": "Twitter",
+          "title": "Twitter/X",
           "link": "https://twitter.com/maxtremaine"
         },
         "linkedin": {
@@ -288,7 +288,7 @@
           "key": "dontTakeRefuge"
         },
         "aCowardDies": {
-          "quote": "A coward dies a million deaths, a solider dies but once.",
+          "quote": "A coward dies a million deaths, a soldier dies but once.",
           "author": "Tupac Shakur",
           "public": true,
           "length": 56,
