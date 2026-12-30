@@ -3,8 +3,21 @@
 const renderContactListItem = (contact) =>
   `<li><a href="${contact.link}" target="_blank">${contact.title}</a></li>`;
 
+const articleLinkTitles = {
+  site: "Read here",
+  linkedin: "LinkedIn",
+  medium: "Medium",
+  github: "GitHub",
+};
+
+const renderArticleLinks = (links) =>
+  Object.keys(articleLinkTitles)
+    .filter((key) => links[key])
+    .map((key) => `<a href="${links[key]}" target="_blank">${articleLinkTitles[key]}</a>`)
+    .join(", ");
+
 const renderArticleListItem = (article) =>
-  `<li><a href="${article.links.site ?? article.links.original}" target="_blank">${article.title}</a>: ${article.description} (${article.date})</li>`;
+  `<li>${article.title}: ${article.description} (${article.date}) ${renderArticleLinks(article.links)}</li>`;
 
 const renderQuoteListItem = (favouriteQuote) =>
   `<li>"${favouriteQuote.quote}" -${favouriteQuote.author}</li>`;

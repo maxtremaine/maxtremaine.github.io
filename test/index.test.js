@@ -16,22 +16,24 @@ describe('index', () => {
                 "date": "Apr 25, 2021",
                 "description": "Mistaking probability for chance will lead you to a meaningless life.",
                 "links": {
-                    "original": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
+                    "medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
                 },
                 "order": 1,
                 "key": "tradingLotteryTickets"
             }
-            const listItem = "<li><a href=\"https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153\" target=\"_blank\">Trading Lottery Tickets</a>: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021)</li>"
+            const listItem = '<li>Trading Lottery Tickets: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021) <a href="https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153" target="_blank">Medium</a></li>'
             chai.assert.equal(renderArticleListItem(sampleArticle), listItem)
         })
-        it('Should prefer the page on this site', () => {
-            const sampleArticle = {
-                "links": {
-                    "site": "/article/lawsOnYourPhone.html",
-                    "original": "https://medium.com/sherpateam/laws-on-your-phone-d0a116568918"
-                }
+    })
+    describe('renderArticleLinks', () => {
+        it('Should link to everything available, and skip what is undefined', () => {
+            const links = {
+                "linkedin": "https://www.linkedin.com/pulse/sample",
+                "medium": undefined,
+                "site": "/article/sample.html"
             }
-            chai.assert.include(renderArticleListItem(sampleArticle), 'href="/article/lawsOnYourPhone.html"')
+            const expected = '<a href="/article/sample.html" target="_blank">Read here</a>, <a href="https://www.linkedin.com/pulse/sample" target="_blank">LinkedIn</a>'
+            chai.assert.equal(renderArticleLinks(links), expected)
         })
     })
     describe('renderQuoteListItem', () => {
