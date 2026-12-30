@@ -3,13 +3,14 @@
 const renderContactListItem = (contact) =>
   `<li><a href="${contact.link}" target="_blank">${contact.title}</a></li>`;
 
-const renderArticleLinks = (links) =>
+// The title is the first link. The rest are named after their keys.
+const renderArticleLinks = ({ title, links }) =>
   Object.entries(links)
-    .map(([name, url]) => `<a href="${url}" target="_blank">${name}</a>`)
+    .map(([name, url], i) => `<a href="${url}" target="_blank">${i === 0 ? title : name}</a>`)
     .join(", ");
 
 const renderArticleListItem = (article) =>
-  `<li>${article.title}: ${article.description} (${article.date}) ${renderArticleLinks(article.links)}</li>`;
+  `<li>${renderArticleLinks(article)}: ${article.description} (${article.date})</li>`;
 
 const renderQuoteListItem = (favouriteQuote) =>
   `<li>"${favouriteQuote.quote}" -${favouriteQuote.author}</li>`;

@@ -41,6 +41,6 @@ Max reads the `.html` files themselves. Each one should make sense from top to b
 - **`main` is the live site.** Nothing checks a push before it's public. Work on a branch, and leave the merge to Max.
 - **The words are Max's.** Suggest edits to them, and make those edits only when Max agrees.
 - **Everything here is public, this file included.** In `src/data.json`, `"public": false` keeps a quote off the page, but anyone can still read it in the file.
-- **`src/data.json` is kept by hand.** When you change it, set `lastUpdated` to today's date. Give a new article `"order": 1`, and move the others down by one.
+- **`src/data.json` is kept by hand.** When you change it, set `lastUpdated` to today's date. Give a new article `"order": 1`, and move the others down by one. An article's title opens the first of its `links`, so list `Site` first.
 
 If your change makes a line in this file wrong, fix that line in the same change.
