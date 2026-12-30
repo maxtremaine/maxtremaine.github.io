@@ -3,14 +3,14 @@
 const renderContactListItem = (contact) =>
   `<li><a href="${contact.link}" target="_blank">${contact.title}</a></li>`;
 
-// The title is the first link. The rest are named after their keys.
-const renderArticleLinks = ({ title, links }) =>
+const renderArticleLinks = (links) =>
   Object.entries(links)
-    .map(([name, url], i) => `<a href="${url}" target="_blank">${i === 0 ? title : name}</a>`)
+    .map(([name, url]) => `<a href="${url}" target="_blank">${name}</a>`)
     .join(", ");
 
+// The title opens the LinkedIn copy, or the first link when there isn't one.
 const renderArticleListItem = (article) =>
-  `<li>${renderArticleLinks(article)}: ${article.description} (${article.date})</li>`;
+  `<li><a href="${article.links.LinkedIn ?? Object.values(article.links)[0]}" target="_blank">${article.title}</a>: ${article.description} (${article.date}) | ${renderArticleLinks(article.links)}</li>`;
 
 const renderQuoteListItem = (favouriteQuote) =>
   `<li>"${favouriteQuote.quote}" -${favouriteQuote.author}</li>`;
