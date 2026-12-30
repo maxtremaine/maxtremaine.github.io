@@ -66,8 +66,8 @@
           "date": "November 10, 2026",
           "description": "Don’t mistake excitement about AI for potential.",
           "links": {
-            "site": "/article/inDefenceOfSlowAdopters.html",
-            "linkedin": "https://www.linkedin.com/pulse/defence-slow-adopters-max-tremaine-cefqc/"
+            "Site": "/article/inDefenceOfSlowAdopters.html",
+            "LinkedIn": "https://www.linkedin.com/pulse/defence-slow-adopters-max-tremaine-cefqc/"
           },
           "order": 1,
           "key": "inDefenceOfSlowAdopters"
@@ -77,7 +77,7 @@
           "date": "March 25, 2026",
           "description": "A curated collection of instructions and prompts I use to work effectively with AI.",
           "links": {
-            "github": "https://github.com/maxtremaine/ai-playbook"
+            "GitHub": "https://github.com/maxtremaine/ai-playbook"
           },
           "order": 2,
           "key": "aiPlaybook"
@@ -87,7 +87,7 @@
           "date": "February 19, 2026",
           "description": "The changing landscape for travel authorizations and what it means for airline teams.",
           "links": {
-            "linkedin": "https://www.linkedin.com/pulse/you-shall-board-max-tremaine-h3ldc/"
+            "LinkedIn": "https://www.linkedin.com/pulse/you-shall-board-max-tremaine-h3ldc/"
           },
           "order": 3,
           "key": "youShallNotBoard"
@@ -97,7 +97,7 @@
           "date": "December 11, 2025",
           "description": "A personal reflection on building Sherpa° from an idea to the travel industry's leading documentation platform.",
           "links": {
-            "linkedin": "https://www.linkedin.com/pulse/ten-years-crossing-borders-max-tremaine-x2mxc/"
+            "LinkedIn": "https://www.linkedin.com/pulse/ten-years-crossing-borders-max-tremaine-x2mxc/"
           },
           "order": 4,
           "key": "tenYearsCrossingBorders"
@@ -107,7 +107,7 @@
           "date": "July 21, 2025",
           "description": "How sherpa is using AI to deliver effortless, reliable visa services.",
           "links": {
-            "linkedin": "https://www.linkedin.com/pulse/scale-verify-how-sherpa-using-ai-deliver-effortless-visa-max-tremaine-p2yuc/"
+            "LinkedIn": "https://www.linkedin.com/pulse/scale-verify-how-sherpa-using-ai-deliver-effortless-visa-max-tremaine-p2yuc/"
           },
           "order": 5,
           "key": "scaleButVerify"
@@ -117,8 +117,8 @@
           "date": "May 21, 2025",
           "description": "Hiring leaders who can use Generative AI effectively so you can meet the new bar for efficiency.",
           "links": {
-            "site": "/article/theBatchFramework.html",
-            "linkedin": "https://www.linkedin.com/pulse/hiring-leaders-use-generative-ai-unlocking-efficiency-max-tremaine-idm1c/"
+            "Site": "/article/theBatchFramework.html",
+            "LinkedIn": "https://www.linkedin.com/pulse/hiring-leaders-use-generative-ai-unlocking-efficiency-max-tremaine-idm1c/"
           },
           "order": 6,
           "key": "theBatchFramework"
@@ -128,7 +128,7 @@
           "date": "Mar 26, 2025",
           "description": "Why everyone needs pre-travel authorization.",
           "links": {
-            "linkedin": "https://www.linkedin.com/pulse/electronic-entry-requirements-why-everyone-suddenly-needs-tremaine-uqyqc"
+            "LinkedIn": "https://www.linkedin.com/pulse/electronic-entry-requirements-why-everyone-suddenly-needs-tremaine-uqyqc"
           },
           "order": 7,
           "key": "electronicEntryRequirements"
@@ -138,7 +138,7 @@
           "date": "Dec 17, 2023",
           "description": "What I would have liked to know about M&A before doing some research.",
           "links": {
-            "medium": "https://maxtremaine.medium.com/basics-of-m-a-for-founders-6a52934f6858"
+            "Medium": "https://maxtremaine.medium.com/basics-of-m-a-for-founders-6a52934f6858"
           },
           "order": 8,
           "key": "AForFounders"
@@ -148,7 +148,7 @@
           "date": "Apr 25, 2021",
           "description": "Mistaking probability for chance will lead you to a meaningless life.",
           "links": {
-            "medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
+            "Medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
           },
           "order": 9,
           "key": "tradingLotteryTickets"
@@ -158,8 +158,8 @@
           "date": "Aug 28, 2020",
           "description": "A storybook startup and its journey through corporate finance.",
           "links": {
-            "site": "/article/employeeStockOptionsInContext.html",
-            "medium": "https://medium.com/@maxtremaine/employee-stock-options-in-context-e54a3528cff8"
+            "Site": "/article/employeeStockOptionsInContext.html",
+            "Medium": "https://medium.com/@maxtremaine/employee-stock-options-in-context-e54a3528cff8"
           },
           "order": 10,
           "key": "employeeStockOptions"
@@ -169,7 +169,7 @@
           "date": "Dec 7, 2016",
           "description": "Some horror stories about visa applications from Sherpa's customer discovery interviews.",
           "links": {
-            "medium": "https://medium.com/sherpateam/stories-from-our-users-5b8afad1633#.ljg6m113p"
+            "Medium": "https://medium.com/sherpateam/stories-from-our-users-5b8afad1633#.ljg6m113p"
           },
           "order": 11,
           "key": "theWorstPartOfTravel"
@@ -179,8 +179,8 @@
           "date": "Nov 11, 2016",
           "description": "An overview of some of my findings researching travel visa requirements, and people's experiences applying for travel visas.",
           "links": {
-            "site": "/article/nobodyLikesTravelVisas.html",
-            "medium": "https://medium.com/sherpateam/nobody-likes-travel-visas-cd0031dff186#.td9nqa5py"
+            "Site": "/article/nobodyLikesTravelVisas.html",
+            "Medium": "https://medium.com/sherpateam/nobody-likes-travel-visas-cd0031dff186#.td9nqa5py"
           },
           "order": 12,
           "key": "nobodyLikesTravelVisas"
@@ -190,8 +190,8 @@
           "date": "Jul 4, 2016",
           "description": "Some of my thoughts on the changing travel documentation landscape.",
           "links": {
-            "site": "/article/yourPhoneWillReplaceYourPassport.html",
-            "medium": "https://medium.com/sherpateam/your-phone-as-a-passport-e2463191db36#.4urbbtem5"
+            "Site": "/article/yourPhoneWillReplaceYourPassport.html",
+            "Medium": "https://medium.com/sherpateam/your-phone-as-a-passport-e2463191db36#.4urbbtem5"
           },
           "order": 13,
           "key": "yourPhoneWillReplaceYourPassport"
@@ -201,8 +201,8 @@
           "date": "Jun 20, 2016",
           "description": "Some of my thoughts on the application of mobile technologies to the consumption of legal and regulatory data.",
           "links": {
-            "site": "/article/lawsOnYourPhone.html",
-            "medium": "https://medium.com/sherpateam/laws-on-your-phone-d0a116568918#.2t4mo5gs0"
+            "Site": "/article/lawsOnYourPhone.html",
+            "Medium": "https://medium.com/sherpateam/laws-on-your-phone-d0a116568918#.2t4mo5gs0"
           },
           "order": 14,
           "key": "lawsOnYourPhone"

@@ -3,17 +3,9 @@
 const renderContactListItem = (contact) =>
   `<li><a href="${contact.link}" target="_blank">${contact.title}</a></li>`;
 
-const articleLinkTitles = {
-  site: "Read here",
-  linkedin: "LinkedIn",
-  medium: "Medium",
-  github: "GitHub",
-};
-
 const renderArticleLinks = (links) =>
-  Object.keys(articleLinkTitles)
-    .filter((key) => links[key])
-    .map((key) => `<a href="${links[key]}" target="_blank">${articleLinkTitles[key]}</a>`)
+  Object.entries(links)
+    .map(([name, url]) => `<a href="${url}" target="_blank">${name}</a>`)
     .join(", ");
 
 const renderArticleListItem = (article) =>

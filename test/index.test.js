@@ -16,7 +16,7 @@ describe('index', () => {
                 "date": "Apr 25, 2021",
                 "description": "Mistaking probability for chance will lead you to a meaningless life.",
                 "links": {
-                    "medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
+                    "Medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
                 },
                 "order": 1,
                 "key": "tradingLotteryTickets"
@@ -26,13 +26,12 @@ describe('index', () => {
         })
     })
     describe('renderArticleLinks', () => {
-        it('Should link to everything available, and skip what is undefined', () => {
+        it('Should name each link after its key', () => {
             const links = {
-                "linkedin": "https://www.linkedin.com/pulse/sample",
-                "medium": undefined,
-                "site": "/article/sample.html"
+                "Site": "/article/sample.html",
+                "LinkedIn": "https://www.linkedin.com/pulse/sample"
             }
-            const expected = '<a href="/article/sample.html" target="_blank">Read here</a>, <a href="https://www.linkedin.com/pulse/sample" target="_blank">LinkedIn</a>'
+            const expected = '<a href="/article/sample.html" target="_blank">Site</a>, <a href="https://www.linkedin.com/pulse/sample" target="_blank">LinkedIn</a>'
             chai.assert.equal(renderArticleLinks(links), expected)
         })
     })
