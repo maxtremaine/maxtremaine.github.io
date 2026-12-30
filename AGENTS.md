@@ -26,7 +26,7 @@ Stop at the first of these that works. Config files and dependencies count as co
 Max reads the `.html` files themselves. Each one should make sense from top to bottom in a plain text editor.
 
 - **Put the words in the HTML.** Don't insert them with a script. The home page predates this rule, so don't copy it: `src/index.js` fills it from `src/data.json`.
-- **Style the tags.** A classless stylesheet fits this site. A framework that needs `class="mt-4 flex text-lg"` on each element doesn't, even from a CDN.
+- **Style the tags.** Every page shares `style.css`, which has no classes. A framework that needs `class="mt-4 flex text-lg"` on each element doesn't fit, even from a CDN.
 - **Keep the markup plain.** Leave out minified code, generated markup, and wrapper elements that exist only for styling.
 
 ## Run and check
