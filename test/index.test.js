@@ -15,12 +15,23 @@ describe('index', () => {
                 "title": "Trading Lottery Tickets",
                 "date": "Apr 25, 2021",
                 "description": "Mistaking probability for chance will lead you to a meaningless life.",
-                "link": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153",
+                "links": {
+                    "original": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
+                },
                 "order": 1,
                 "key": "tradingLotteryTickets"
             }
             const listItem = "<li><a href=\"https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153\" target=\"_blank\">Trading Lottery Tickets</a>: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021)</li>"
             chai.assert.equal(renderArticleListItem(sampleArticle), listItem)
+        })
+        it('Should prefer the page on this site', () => {
+            const sampleArticle = {
+                "links": {
+                    "site": "/article/lawsOnYourPhone.html",
+                    "original": "https://medium.com/sherpateam/laws-on-your-phone-d0a116568918"
+                }
+            }
+            chai.assert.include(renderArticleListItem(sampleArticle), 'href="/article/lawsOnYourPhone.html"')
         })
     })
     describe('renderQuoteListItem', () => {

@@ -19,4 +19,3 @@ Mocha in browser is used for testing. To run tests, navigate to https://localhos
 - [ ] Maximum Width for Body
 - [ ] Change "Twitter" to "Twitter/X"
 - [ ] Random Quote
-- [ ] Update homepage article links to point to `/article` pages

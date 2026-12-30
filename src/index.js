@@ -4,7 +4,7 @@ const renderContactListItem = (contact) =>
   `<li><a href="${contact.link}" target="_blank">${contact.title}</a></li>`;
 
 const renderArticleListItem = (article) =>
-  `<li><a href="${article.link}" target="_blank">${article.title}</a>: ${article.description} (${article.date})</li>`;
+  `<li><a href="${article.links.site ?? article.links.original}" target="_blank">${article.title}</a>: ${article.description} (${article.date})</li>`;
 
 const renderQuoteListItem = (favouriteQuote) =>
   `<li>"${favouriteQuote.quote}" -${favouriteQuote.author}</li>`;
