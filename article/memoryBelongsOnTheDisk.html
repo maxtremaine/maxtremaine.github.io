@@ -8,8 +8,8 @@
     <meta property="og:description" content="How to run recurring AI tasks with persistent, shared memory." />
     <meta property="og:image" content="https://maxtremaine.github.io/img/beardHeadshot.sm.jpg" />
     <meta name="twitter:card" content="summary" />
-    <link rel="stylesheet" href="/style.css" />
-    <link rel="icon" type="image/png" href="/img/favicon.png" fetchpriority="low" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" fetchpriority="low" />
   </head>
   <body>
     <a href="/">Home</a>
@@ -24,7 +24,7 @@
 <p>The storage holds three things. The instructions are a document, so anyone you share it with can read it, comment on it, or fix a line. The run log is a database that shows how each run went. The data is what you're working on, like your mailbox, your task list, or your documents.</p>
 <p>Most people today write their instructions straight into Claude, or whichever app they use, as skills or saved prompts. I recommend leaving only a stub in each app. A stub is a line or two that tells the model which page to open in shared storage and follow. With the full instructions on that page, your team can read and reuse them, and you can ask a model to analyze all of them at once.</p>
 <figure>
-<img src="/img/memoryBelongsOnTheDisk.webp" alt="Diagram. Shared storage holds the instructions, the run log, and the data. The background agent reads the instructions, writes the run log, and updates the data. The assistant reads the run log, improves the instructions, and updates the data. You read the data, and edit and approve drafts. You and the assistant also chat." width="1440" height="810" loading="lazy" />
+<img src="../img/memoryBelongsOnTheDisk.webp" alt="Diagram. Shared storage holds the instructions, the run log, and the data. The background agent reads the instructions, writes the run log, and updates the data. The assistant reads the run log, improves the instructions, and updates the data. You read the data, and edit and approve drafts. You and the assistant also chat." width="1440" height="810" loading="lazy" />
 <figcaption>The background agent writes to the run log, the assistant reads the log and improves the instructions, and the next run reads them. You read the data, edit and approve drafts, and chat with the assistant.</figcaption>
 </figure>
 <h2>Connect three kinds of intelligence</h2>

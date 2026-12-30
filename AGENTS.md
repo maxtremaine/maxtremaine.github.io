@@ -17,7 +17,7 @@ Stop at the first of these that works. Config files and dependencies count as co
 
 **Argue for less.** When Max asks for a feature, offer the smallest version that does the job, and say so if the site would be better without it. If a page feels flat, suggest better words or type before you add an element. Before you hand work over, reread your diff and delete anything the page works without.
 
-**No build step.** Browsers get the `.html` files exactly as Max sees them here, so nothing is compiled, bundled, or generated. `serve`, for local previews, is the only npm package. Don't add another.
+**No build step.** Browsers get the `.html` files exactly as Max sees them here, so nothing is compiled, bundled, or generated. There are no npm packages. Don't add one.
 
 **Pin what you load.** Ask the CDN for an exact version, and give scripts an `integrity` hash. Someone else's release should never change this site.
 
@@ -31,8 +31,8 @@ Max reads the `.html` files themselves. Each one should make sense from top to b
 
 ## Run and check
 
-- `npm i`, then `npm test`, starts a web server at `http://localhost:3000`. It keeps running until you stop it.
-- Preview an article at `/article/theBatchFramework.html`.
+- Open the `.html` file in a browser. There's no server to run.
+- Use relative paths for styles, images, and articles, such as `../style.css`, so that pages work when opened this way.
 - Look at your change at phone and desktop widths before you call it done.
 
 ## Publish with care
