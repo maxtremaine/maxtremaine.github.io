@@ -28,7 +28,8 @@ document.renderMTDC = (data) => {
     data.favouriteQuotes,
   )
     .filter((quote) => quote.public)
-    .sort((a, b) => a.length - b.length)
+    .map((quote) => ({ ...quote, order: Math.random() }))
+    .sort((a, b) => a.order - b.order)
     .map(renderQuoteListItem)
     .join("");
 };

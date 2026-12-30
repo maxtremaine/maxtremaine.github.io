@@ -16,5 +16,4 @@ Mocha in browser is used for testing. To run tests, navigate to https://localhos
 
 ## To Do
 
-- [ ] Random Quote
 - [ ] Update homepage article links to point to `/article` pages
