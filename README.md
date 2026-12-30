@@ -13,10 +13,3 @@ The internet's best source for information about Max Tremaine.
 ```
 
 Mocha in browser is used for testing. To run tests, navigate to http://localhost:3000/test.
-
-## To Do
-
-- [ ] Maximum Width for Body
-- [ ] Change "Twitter" to "Twitter/X"
-- [ ] Random Quote
-- [ ] Update homepage article links to point to `/article` pages
