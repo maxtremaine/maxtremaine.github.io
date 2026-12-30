@@ -8,8 +8,8 @@
     <meta property="og:description" content="An overview of some of my findings researching travel visa requirements, and people's experiences applying for travel visas." />
     <meta property="og:image" content="https://maxtremaine.github.io/img/beardHeadshot.sm.jpg" />
     <meta name="twitter:card" content="summary" />
-    <link rel="stylesheet" href="/style.css" />
-    <link rel="icon" type="image/png" href="/img/favicon.png" fetchpriority="low" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" fetchpriority="low" />
   </head>
   <body>
     <a href="/">Home</a>
@@ -19,19 +19,19 @@
 <p>Nov 11, 2016</p>
 <p>I had an epiphany on the way to a Michigan Wolverines basketball game. I was crossing the border from Windsor Ontario into Detroit, and my friend asked, “Can you carry an open beer here?” I’m from Toronto, where you can’t buy beer outside of strictly regulated outlets (literally, “The Beer Store”), and drinking in public is punished severely, so I assumed that would be the case across the border. I consulted Google.</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas0.webp" alt="Google’s First Page for “open alcohol michigan”" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas0.webp" alt="Google’s First Page for “open alcohol michigan”" loading="lazy" />
 <figcaption>Google’s First Page for “open alcohol michigan”</figcaption>
 </figure>
 <p>It is pretty easy to find the laws that govern open alcohol in Michigan, but it turns out that isn’t enough. There are several sections of the Michigan Legislature that apply to open alcohol in public, they’re not clearly laid out, and they’re not written in plain English. It took about a half hour to figure out what the laws meant.</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas1.webp" alt="Michigan Legislature — Sections 257.624a, 436.1915 &amp; 436.2021" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas1.webp" alt="Michigan Legislature — Sections 257.624a, 436.1915 &amp; 436.2021" loading="lazy" />
 <figcaption>Michigan Legislature — Sections 257.624a, 436.1915 &amp; 436.2021</figcaption>
 </figure>
 <p>There wasn’t an easy alternative for finding out if what we wanted to do was legal, and that hit me. This is the kind of issue that can be solved over a period of time in one’s home jurisdiction, getting to know the relevant laws and becoming comfortable with the general policies and governance structure, but when you’re travelling you don’t have the luxury of time to get to know the laws of your destination. That’s a problem in need of a solution.</p>
 <h2>Minimum Viable Product</h2>
 <p>Armed with this insight, Ivan Sharko and I made our first product, Easy Law. It was a really simple application that would show summaries of state laws for a few often searched behaviours, allowing for apples-to-apples comparison from state to state. Our unique value proposition was, “One click to know what’s legal.”</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas2.webp" alt="Easy Law 1.0 for iOS" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas2.webp" alt="Easy Law 1.0 for iOS" loading="lazy" />
 <figcaption>Easy Law 1.0 for iOS</figcaption>
 </figure>
 <p>We were really happy with our first minimum viable product, which did exactly the job that I had needed on my Michigan border crossing. We put it in people’s hands and asked them what they thought, and their responses were eye-opening. After 70 or so interviews there was one question that came up constantly:</p>
@@ -77,25 +77,25 @@
 </blockquote>
 <p>Most of all, people really didn’t like filling out the same forms over and over again:</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas3.webp" alt="A Pie Chart of Our Initial Findings" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas3.webp" alt="A Pie Chart of Our Initial Findings" loading="lazy" />
 <figcaption>A Pie Chart of Our Initial Findings</figcaption>
 </figure>
 <p>One question we eventually started opening our interviews with was, “Have you ever applied for a travel visa?” The answers we got fell into two distinct categories, “No;” and “Yes; it was a bad experience. I don’t like filling out forms and/or standing in lines.” It struck us that this was a widespread issue with the users that were drawn to our app, and there wasn’t a big name solution in the market for dealing with it.</p>
 <p>We started building Sherpa — the easiest way to get a travel visa. Our strategy was to retool our existing product to display only travel visa and customs laws, and build in the capacity to apply for a couple of travel visas. A few prototypes later we had Sherpa 1.0, the first product we’ve seen that covers the whole process of finding and storing a travel visa on a mobile device.</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas4.webp" alt="Sherpa 1.0 for iOS" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas4.webp" alt="Sherpa 1.0 for iOS" loading="lazy" />
 <figcaption>Sherpa 1.0 for iOS</figcaption>
 </figure>
 <p>From our interviews we knew that travel documentation was a salient issue that travellers were facing. We continued to get feedback on what an end-to-end travel visa solution would look like, making incremental changes along the way. Without having a manifesto, or even a mission, we had set out to replace passports altogether. Now we offer visa requirements and applications for users of 7 citizenships travelling to &gt;150 destinations.</p>
 <h2>Stepping Back</h2>
 <p>When we first stumbled upon this issue, the analyst inside of me started to ask, “Could this be a business?” We had been led down the travel visa rabbit hole by our users, so we didn’t really have a clear idea of how big that market was. I started digging into any accessible reports on travel and migration, and was happily surprised with what I found.</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas5.webp" alt="Relevant Data on Tourism and Migration" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas5.webp" alt="Relevant Data on Tourism and Migration" loading="lazy" />
 <figcaption>Relevant Data on Tourism and Migration</figcaption>
 </figure>
 <p>It turns out that lots of people need visas. Whether for tourism, education, work or business, there are hundreds-of-millions issued each year. The details of who is applying for visas are also interesting, with the trends indicating both departure growth in regions that need lots of travel visas, and more visa requirements in regions with many departures. Taking into account the growing importance of mobile devices, there was a confluence of trends that made the product we had stumbled upon make sense.</p>
 <figure>
-<img src="/img/nobodyLikesTravelVisas6.webp" alt="Tourist Visa Market Size by Visa Requirement Probability" loading="lazy" />
+<img src="../img/nobodyLikesTravelVisas6.webp" alt="Tourist Visa Market Size by Visa Requirement Probability" loading="lazy" />
 <figcaption>Tourist Visa Market Size by Visa Requirement Probability</figcaption>
 </figure>
 <p>There’s better public data on the tourist visa market, so that’s what I’ll focus on in this summary of our findings. There’s growth across the tourism market in terms of both the number of international tourist departures, and tourism expenditure; and the group of countries included in the Asia/Pacific, Middle East and African regions, who have to apply for the most visas, are gaining market share over Europe and the Americas. As governments move to electronic visas (e-visas, administered paper-free), case studies including Canada and Australia have shown that it becomes feasible for customs and immigration arms to require more tourists to apply for visas, allowing for better record keeping and appeasing common fears of illegal migration. These trends all contribute to an increase in travel visa requirements at a top level, solidifying the need for Sherpa.</p>
