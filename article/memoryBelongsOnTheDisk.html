@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Belongs on the Disk | Max Tremaine</title>
+    <meta property="og:title" content="Memory Belongs on the Disk" />
+    <meta property="og:description" content="How to run recurring AI tasks with persistent, shared memory." />
+    <meta property="og:image" content="https://maxtremaine.github.io/img/beardHeadshot.sm.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" type="image/png" href="/img/favicon.png" fetchpriority="low" />
+  </head>
+  <body>
+    <a href="/">Home</a>
+    <article>
+<h1>Memory Belongs on the Disk</h1>
+<p><em>How to run recurring AI tasks with persistent, shared memory.</em></p>
+<p>Max Tremaine - December 30, 2026</p>
+<p>By the end of this article, you'll know how to turn the scheduled tasks you already have into background agents that improve as they run, that your team can see, and that stay with you when you change models. You need to put the memory in the right place, connect three kinds of intelligence to it, and close the loop.</p>
+<h2>Put the memory on the disk</h2>
+<p>Most AI products now come with a memory, and most of them keep it inside their own app, out of reach of your team and your other tools. I think we accept that because we hear "memory" and picture RAM, which had to sit close to the processor to be useful.</p>
+<p>A model already has its RAM. We call it the context window, and it starts empty on each run. Anything it needs next time has to come from a disk. <a href="https://www.youtube.com/watch?v=zjkBMFhNj_g" target="_blank">Andrej Karpathy</a> and the authors of the <a href="https://arxiv.org/abs/2310.08560v2" target="_blank">MemGPT paper</a> both drew that comparison in 2023. A disk can sit anywhere. The memory that helps you next week belongs on the disk, with the rest of your data. By "the disk," I mean shared storage that the model, your team, and you can all open. I use Notion for this today, and any platform where you can share documents and databases will do.</p>
+<p>The storage holds three things. The instructions are a document, so anyone you share it with can read it, comment on it, or fix a line. The run log is a database that shows how each run went. The data is what you're working on, like your mailbox, your task list, or your documents.</p>
+<p>Most people today write their instructions straight into Claude, or whichever app they use, as skills or saved prompts. I recommend leaving only a stub in each app. A stub is a line or two that tells the model which page to open in shared storage and follow. With the full instructions on that page, your team can read and reuse them, and you can ask a model to analyze all of them at once.</p>
+<figure>
+<img src="/img/memoryBelongsOnTheDisk.webp" alt="Diagram. Shared storage holds the instructions, the run log, and the data. The background agent reads the instructions, writes the run log, and updates the data. The assistant reads the run log, improves the instructions, and updates the data. You read the data, and edit and approve drafts. You and the assistant also chat." width="1440" height="810" loading="lazy" />
+<figcaption>The background agent writes to the run log, the assistant reads the log and improves the instructions, and the next run reads them. You read the data, edit and approve drafts, and chat with the assistant.</figcaption>
+</figure>
+<h2>Connect three kinds of intelligence</h2>
+<p>A background agent runs at set times or on a trigger, with no user interaction. If you've set up a scheduled task, you already have a simple one. An assistant works with you in chat, and starts the conversation when something needs you. You are the third, and you open the storage directly.</p>
+<p>Keep the first two separate. The background agent works constantly, so you benefit from AI even when you're not sitting there talking to it. The assistant is available when you want it, and prompts you when it needs your input. That split lets the background agent run under tight limits and log whatever it isn't sure about, while the assistant brings you anything that needs your say, like sending a reply or changing the instructions.</p>
+<p>All three take their input from storage and put their output back. The background agent and the assistant connect only through the storage, so you can replace the model or the assistant without rebuilding the rest.</p>
+<h2>Close the loop</h2>
+<p>My inbox is a good example, and the data here is the mailbox itself.</p>
+<p><strong>The background agent handles the routine.</strong> Every hour it reads my instructions, files what I don't need to see, stars what needs me, and drafts replies. Then it logs what it did and where the instructions left it guessing.</p>
+<p><strong>The assistant handles the exceptions.</strong> Each weekday morning it starts a conversation with what still needs me. It has already found the document or written the draft, so I can answer "go" or settle the one question it's stuck on. I use Claude Duet for this today.</p>
+<p><strong>I see what's left.</strong> When I dip my head into my inbox, it's amazingly manageable. I might leave it for two days, and instead of hundreds of new emails, I see the handful that made it through the system.</p>
+<p>The exceptions also improve the instructions. Say a newsletter arrives that no rule covers. The background agent makes a careful call, logs the gap, and suggests a rule. My assistant brings me the suggestion, and if I approve it, the rule goes into the document for the next run. Early on, almost every run had a suggestion, and most were repeats. I approved the good ones and had each run check the log first. Now most runs have nothing new to raise.</p>
+<h2>Gain twice from every run</h2>
+<p>A closed loop gives you the work you asked for and better instructions for next time. In most setups, improving the instructions is a separate job that rarely gets done. I build that step into every recurring task I set up, so I don't have to give the same correction twice. My meeting prep now checks whether the other person is away, because it missed that once.</p>
+<p>Alex Gogan, who leads engineering at Sherpa, made "close every loop" one of our principles for working with AI, and it goes well beyond background agents. AI can help you answer a partner's question faster. Put the answer back into shared storage, and the next person who gets that question starts with it. Diana Hu at <a href="https://www.ycombinator.com/library/OX-how-to-build-a-company-with-ai-from-the-ground-up" target="_blank">Y Combinator</a> tells founders to run their whole company as a closed loop.</p>
+<p>You also end up writing down your judgment. Few of us could sit down and explain how we decide what deserves our attention. Approve one rule at a time, and you have that explanation in a document your team can use.</p>
+<p>And the gains stay with you. Anyone can use the model you use. Only you have the corrections, because they come from your own work.</p>
+<h2>Open up one scheduled task</h2>
+<p>Memory belongs in shared storage, where you can read it, share it, and fix it. When the background agent, the assistant, and you all work through that storage, you can replace either app and keep the instructions and the history. Log every run and review the log, and each fix carries into the next run.</p>
+<p>You probably have a few scheduled tasks already. If they're like most, the instructions and the results live inside the app that runs them. Your team can't see them, you rarely review them, and they run the same way they did on the day you set them up.</p>
+<p>Pick one. Move its instructions into a document your team can open, and have the task read it at the start of each run. Have it log what it did and where it had to guess in a database your team can also see. Then book half an hour a week to read the log and fix the instructions.</p>
+<p>Maybe one day the people who build the models will build these choices in. For now, I get to think about how my work is designed, and that's a lot of fun. We're lucky to be living through a shift like this.</p>
+<p>A year from now, you'll be on a different model, and your instructions will have a year's worth of fixes in them. Start that year this week!</p>
+<p><em>Max Tremaine is co-founder and CEO of Sherpa.</em></p>
+    </article>
+  </body>
+</html>
