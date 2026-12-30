@@ -15,12 +15,24 @@ describe('index', () => {
                 "title": "Trading Lottery Tickets",
                 "date": "Apr 25, 2021",
                 "description": "Mistaking probability for chance will lead you to a meaningless life.",
-                "link": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153",
+                "links": {
+                    "Medium": "https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153"
+                },
                 "order": 1,
                 "key": "tradingLotteryTickets"
             }
-            const listItem = "<li><a href=\"https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153\" target=\"_blank\">Trading Lottery Tickets</a>: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021)</li>"
+            const listItem = '<li>Trading Lottery Tickets: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021) <a href="https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153" target="_blank">Medium</a></li>'
             chai.assert.equal(renderArticleListItem(sampleArticle), listItem)
+        })
+    })
+    describe('renderArticleLinks', () => {
+        it('Should name each link after its key', () => {
+            const links = {
+                "Site": "/article/sample.html",
+                "LinkedIn": "https://www.linkedin.com/pulse/sample"
+            }
+            const expected = '<a href="/article/sample.html" target="_blank">Site</a>, <a href="https://www.linkedin.com/pulse/sample" target="_blank">LinkedIn</a>'
+            chai.assert.equal(renderArticleLinks(links), expected)
         })
     })
     describe('renderQuoteListItem', () => {
