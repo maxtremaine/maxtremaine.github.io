@@ -31,8 +31,7 @@ Max reads the `.html` files themselves. Each one should make sense from top to b
 
 ## Run and check
 
-- `npm i`, then `npm test`, starts a web server at `http://localhost:3000`. It doesn't run the tests, and it keeps running until you stop it.
-- The tests run in a browser at `http://localhost:3000/test`, which loads Mocha and Chai from unpkg.com. Every test must pass.
+- `npm i`, then `npm test`, starts a web server at `http://localhost:3000`. It keeps running until you stop it.
 - Preview an article at `/article/theBatchFramework.html`.
 - Look at your change at phone and desktop widths before you call it done.
 
@@ -40,7 +39,7 @@ Max reads the `.html` files themselves. Each one should make sense from top to b
 
 - **`main` is the live site.** Nothing checks a push before it's public. Work on a branch, and leave the merge to Max.
 - **The words are Max's.** Suggest edits to them, and make those edits only when Max agrees.
-- **Everything here is public, this file included.** In `src/data.json`, `"public": false` keeps a quote off the page, but anyone can still read it in the file.
+- **Everything here is public, this file included.** So is the git history: deleting something doesn't hide it.
 - **`index.html` is kept by hand.** Put a new article at the top of its list, and keep the quotes in order of length.
 
 If your change makes a line in this file wrong, fix that line in the same change.

@@ -2,7 +2,7 @@
 
 The internet's best source for information about Max Tremaine.
 
-## Test and Run Locally
+## Run Locally
 
 ```sh
 
@@ -11,5 +11,3 @@ The internet's best source for information about Max Tremaine.
 % npm test
 
 ```
-
-Mocha in browser is used for testing. To run tests, navigate to http://localhost:3000/test.
