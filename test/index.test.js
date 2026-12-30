@@ -21,8 +21,18 @@ describe('index', () => {
                 "order": 1,
                 "key": "tradingLotteryTickets"
             }
-            const listItem = '<li>Trading Lottery Tickets: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021) <a href="https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153" target="_blank">Medium</a></li>'
+            const listItem = '<li><a href="https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153" target="_blank">Trading Lottery Tickets</a>: Mistaking probability for chance will lead you to a meaningless life. (Apr 25, 2021) | <a href="https://maxtremaine.medium.com/trading-lottery-tickets-2857bebb153" target="_blank">Medium</a></li>'
             chai.assert.equal(renderArticleListItem(sampleArticle), listItem)
+        })
+        it('Should link the title to LinkedIn first', () => {
+            const sampleArticle = {
+                "title": "Sample",
+                "links": {
+                    "Site": "/article/sample.html",
+                    "LinkedIn": "https://www.linkedin.com/pulse/sample"
+                }
+            }
+            chai.assert.include(renderArticleListItem(sampleArticle), '<a href="https://www.linkedin.com/pulse/sample" target="_blank">Sample</a>')
         })
     })
     describe('renderArticleLinks', () => {

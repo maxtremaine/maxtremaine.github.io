@@ -8,8 +8,9 @@ const renderArticleLinks = (links) =>
     .map(([name, url]) => `<a href="${url}" target="_blank">${name}</a>`)
     .join(", ");
 
+// The title opens the LinkedIn copy, or the first link when there isn't one.
 const renderArticleListItem = (article) =>
-  `<li>${article.title}: ${article.description} (${article.date}) ${renderArticleLinks(article.links)}</li>`;
+  `<li><a href="${article.links.LinkedIn ?? Object.values(article.links)[0]}" target="_blank">${article.title}</a>: ${article.description} (${article.date}) | ${renderArticleLinks(article.links)}</li>`;
 
 const renderQuoteListItem = (favouriteQuote) =>
   `<li>"${favouriteQuote.quote}" -${favouriteQuote.author}</li>`;
